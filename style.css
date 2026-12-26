@@ -274,9 +274,9 @@ img.card-emoji {
 
 .card--eth .btn { padding: 7px 12px; }
 
-
+/* banners personalizados */
 .banner--eth { background: #0f4c6e; }
-
+.banner--yellow { background: #eab308; }
 .tag--eth {
   background: #0c3a52;
   color: #7dd3fc;
